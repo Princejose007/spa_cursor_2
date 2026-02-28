@@ -1,0 +1,16 @@
+/**
+ * Main Stylesheet
+ * Luxury Ayurvedic Spa — Thrissur, Kerala
+ * 
+ * Modular architecture:
+ * variables → base → layout → components → motion → sections
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap');
+
+@import 'variables.css';
+@import 'base.css';
+@import 'layout.css';
+@import 'components.css';
+@import 'motion.css';
+@import 'sections.css';
